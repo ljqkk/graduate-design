@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    color: #1d1d1f;
+    font-size: 14px;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f5f5f7;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #0077ed;
+}
+
+th {
+    color: #1d1d1f !important;
+    font-weight: 600;
+}
+
+/* Apple Design Card */
+.card {
+    background-color: #fff;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+/* JXNU Theme Colors */
+:root {
+    --jxnu-primary: #8B1A1A;        /* 江西师大红色 */
+    --jxnu-secondary: #C41E3A;      /* 深红色 */
+    --jxnu-accent: #D4AF37;         /* 金色点缀 */
+    --jxnu-light: #FFF5F5;          /* 浅红背景 */
+    --apple-blue: #0071e3;
+    --apple-gray: #f5f5f7;
+    --apple-dark: #1d1d1f;
+}
+
+.front-container {
+    width: 85%; 
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 0;
+    min-height: calc(100vh - 200px);
+}
+
+.myEff {
+    max-width: 500px;
+}
+
+.line1 {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.line2 {
+    word-break: break-all;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+}
+
+/* Apple Design Button Style */
+.apple-btn {
+    background: linear-gradient(135deg, var(--jxnu-primary) 0%, var(--jxnu-secondary) 100%);
+    color: white;
+    border: none;
+    border-radius: 980px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 16px rgba(139, 26, 26, 0.2);
+}
+
+.apple-btn:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 20px rgba(139, 26, 26, 0.3);
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
